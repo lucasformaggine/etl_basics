@@ -1,0 +1,9 @@
+# Cache files
+__pycache__/
+*.pyc
+
+# Data files
+csv/
+
+# Environment files
+.venv/
